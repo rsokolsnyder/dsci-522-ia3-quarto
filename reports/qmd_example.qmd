@@ -31,7 +31,7 @@ between 1906 and 1972 for each province.
 
 Horse population data were sourced from the 
 [Government of Canada's Open Data website](http://open.canada.ca/en/open-data) 
-[@horses1] and [@horses2].
+[@horses1; @horses2].
 
 ## Methods
 
